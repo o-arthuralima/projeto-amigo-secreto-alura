@@ -21,7 +21,7 @@ Permite adicionar participantes, sortear pares aleatórios garantindo que ningu�
 /
 ├── index.html   # Estrutura da página
 ├── style.css    # Estilos visuais
-└── app.js       # Lógica em JavaScript
+└── projetoalura.js       # Lógica em JavaScript
 ```
 
 ---
